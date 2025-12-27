@@ -30,7 +30,7 @@ echo ""
 if command -v virt-manager >/dev/null 2>&1; then
     echo "Virtual Machine Manager is already installed"
 else 
-    echo "Installing virtual machine manager..."
+    echo "Installing Virtual Machine Manager..."
     sudo apt-get install -y virt-manager
     echo "Virtual Machine Manager is installed successfully."
 fi

@@ -12,9 +12,9 @@ set -e
 sudo apt update && sudo apt upgrade -y
 
 if command -v figlet >/dev/null 2>&1; then 
-	echo "Figlet is installed"
+    echo "Filget is already installed"
 else 
-	echo "Figlet is not installed"
+    echo "Installing Figlet..."
 
 	sudo apt-get update -y
 	sudo apt-get install -y figlet wget

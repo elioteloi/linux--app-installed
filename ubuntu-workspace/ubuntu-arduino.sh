@@ -46,7 +46,7 @@ else
 
     # Create a symlink for easy command-line access
     sudo ln -sf /opt/arduino-ide /usr/local/bin/arduino
-        echo "Blender installed successfully."
+    echo "Arduino IDE installed successfully."
 
 fi
 

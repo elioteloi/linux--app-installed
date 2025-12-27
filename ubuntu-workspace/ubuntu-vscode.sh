@@ -30,7 +30,7 @@ echo ""
 if command -v code  >/dev/null 2>&1; then
     echo "Vscode is already installed"
 else 
-    echo "Installing vscode..."
+    echo "Installing Vscode..."
 
     curl -L "https://code.visualstudio.com/sha/download?build=stable&os=linux-deb-x64" -o code_latest_amd64.deb
     sudo apt install -y ./code_latest_amd64.deb
