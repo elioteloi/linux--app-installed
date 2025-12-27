@@ -1,3 +1,14 @@
+#!/bin/bash
+
+if command -v dialog >/dev/null 2>&1; then
+    echo "Dialog is already installed"
+else
+    echo "Installing Dialog..."
+
+    sudo apt update
+    sudo apt install dialog
+fi
+
 HEIGHT=22
 WIDTH=40
 CHOICE_HEIGHT=4
